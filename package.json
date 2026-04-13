@@ -1,0 +1,22 @@
+{
+  "name": "code-promo-footlocker",
+  "version": "1.0.0",
+  "description": "Recuperation automatique de codes promo Foot Locker depuis shopilo.fr",
+  "main": "index.js",
+  "keywords": [
+    "code-promo",
+    "code-promo-foot-locker",
+    "bon-de-reduction-foot-locker",
+    "coupon-foot-locker",
+    "reductions",
+    "shopilo",
+    "coupons"
+  ],
+  "author": "shopilo-fr",
+  "license": "MIT",
+  "homepage": "https://shopilo.fr/reductions/footlocker.fr",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shopilo-fr/code-promo-footlocker.git"
+  }
+}
